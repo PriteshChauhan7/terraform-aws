@@ -1,0 +1,10 @@
+# Local terraform files
+.terraform/
+.terraform.lock.hcl
+
+#state files
+*.tfstate
+*.tfstate.backup
+
+#sensitive files
+terraform.tfvars
